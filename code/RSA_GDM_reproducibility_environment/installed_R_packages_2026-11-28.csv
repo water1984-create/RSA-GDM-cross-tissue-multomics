@@ -1,0 +1,222 @@
+"Package","Version","Bioconductor_package","Analysis_role","Priority","Repository","Library","Depends","Imports"
+"AnnotationDbi","1.72.0","TRUE","analysis_dependency",,"","C:/Rlib/RSA_GDM_4.5","R (>= 2.7.0), methods, stats4, BiocGenerics (>= 0.29.2),
+Biobase (>= 1.17.0), IRanges","DBI, RSQLite, S4Vectors (>= 0.9.25), stats, KEGGREST"
+"BH","1.90.0-1","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5",,
+"Biobase","2.70.0","TRUE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 2.10), BiocGenerics (>= 0.27.1), utils","methods"
+"BiocGenerics","0.56.0","TRUE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 4.0.0), methods, utils, graphics, stats, generics","methods, utils, graphics, stats"
+"BiocIO","1.20.0","TRUE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 4.3.0)","BiocGenerics, S4Vectors, methods, tools"
+"BiocManager","1.30.27","FALSE","other_installed_package",,"","C:/R/R-4.5.3/library",,"utils"
+"BiocParallel","1.44.0","TRUE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","methods, R (>= 4.1.0)","stats, utils, futile.logger, parallel, snow, codetools"
+"BiocVersion","3.22.0","TRUE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 4.4.0)",
+"Biostrings","2.78.0","TRUE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 4.1.0), BiocGenerics (>= 0.37.0), S4Vectors (>=
+0.27.12), IRanges (>= 2.31.2), XVector (>= 0.37.1), Seqinfo","methods, utils, grDevices, stats, crayon"
+"DBI","1.3.0","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","methods, R (>= 3.0.0)",
+"DelayedArray","0.36.1","TRUE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 4.0.0), methods, stats4, Matrix, BiocGenerics (>=
+0.53.3), MatrixGenerics (>= 1.1.3), S4Vectors (>= 0.47.6),
+IRanges (>= 2.17.3), S4Arrays (>= 1.9.3), SparseArray (>=
+1.7.5)","stats"
+"Formula","1.2-6","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 2.0.0), stats",
+"GenomicAlignments","1.46.0","TRUE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 4.0.0), methods, BiocGenerics (>= 0.37.0), S4Vectors (>=
+0.47.6), IRanges (>= 2.23.9), Seqinfo, GenomicRanges (>=
+1.61.1), SummarizedExperiment (>= 1.39.1), Biostrings (>=
+2.77.2), Rsamtools (>= 2.25.1)","methods, utils, stats, BiocGenerics, S4Vectors, IRanges,
+GenomicRanges, Biostrings, Rsamtools, BiocParallel, cigarillo
+(>= 0.99.2)"
+"GenomicFeatures","1.62.0","TRUE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.5.0), BiocGenerics (>= 0.51.2), S4Vectors (>= 0.47.6),
+IRanges (>= 2.37.1), Seqinfo (>= 0.99.2), GenomicRanges (>=
+1.61.1), AnnotationDbi (>= 1.41.4)","methods, utils, stats, DBI, XVector, Biostrings (>= 2.77.2),
+rtracklayer (>= 1.69.1)"
+"GenomicRanges","1.62.1","TRUE","analysis_dependency",,"","C:/Rlib/RSA_GDM_4.5","R (>= 4.0.0), methods, stats4, BiocGenerics (>= 0.53.2),
+S4Vectors (>= 0.45.2), IRanges (>= 2.43.6), Seqinfo (>= 0.99.3)","utils, stats"
+"Hmisc","5.3-1","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 4.2.0)","methods, ggplot2, cluster, rpart, nnet, foreign, gtable, grid,
+gridExtra, data.table, htmlTable (>= 1.11.0), viridisLite,
+htmltools, base64enc, colorspace, rmarkdown, knitr, Formula"
+"IRanges","2.44.0","TRUE","analysis_dependency",,"","C:/Rlib/RSA_GDM_4.5","R (>= 4.0.0), methods, utils, stats, BiocGenerics (>= 0.53.2),
+S4Vectors (>= 0.47.6)","stats4"
+"KEGGREST","1.50.0","TRUE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.5.0)","methods, httr, png, Biostrings"
+"KernSmooth","2.23-26","FALSE","other_installed_package","recommended","","C:/R/R-4.5.3/library","R (>= 2.5.0), stats",
+"MASS","7.3-65","FALSE","other_installed_package","recommended","","C:/R/R-4.5.3/library","R (>= 4.4.0), grDevices, graphics, stats, utils","methods"
+"Matrix","1.7-4","FALSE","other_installed_package","recommended","","C:/R/R-4.5.3/library","R (>= 4.4), methods","grDevices, graphics, grid, lattice, stats, utils"
+"MatrixGenerics","1.22.0","TRUE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","matrixStats (>= 1.4.1)","methods"
+"R6","2.6.1","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.6)",
+"RColorBrewer","1.1-3","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 2.0.0)",
+"RCurl","1.98-1.20","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.4.0), methods","bitops"
+"RSQLite","3.53.3","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.1.0)","bit64, blob (>= 1.2.0), DBI (>= 1.2.0), memoise, methods,
+pkgconfig, rlang"
+"Rcpp","1.1.2","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.5.0)","methods, utils"
+"RcppArmadillo","15.8.0-1","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.3.0)","Rcpp (>= 1.1.1), stats, utils, methods"
+"Rhtslib","3.6.0","TRUE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5",,"tools"
+"Rsamtools","2.26.0","TRUE","analysis_dependency",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.5.0), methods, Seqinfo, GenomicRanges (>= 1.61.1),
+Biostrings (>= 2.77.2)","utils, BiocGenerics (>= 0.25.1), S4Vectors (>= 0.17.25),
+IRanges (>= 2.13.12), XVector (>= 0.19.7), bitops,
+BiocParallel, stats"
+"S4Arrays","1.10.1","TRUE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 4.3.0), methods, Matrix, abind, BiocGenerics (>=
+0.45.2), S4Vectors (>= 0.47.6), IRanges","stats"
+"S4Vectors","0.48.1","TRUE","analysis_dependency",,"","C:/Rlib/RSA_GDM_4.5","R (>= 4.0.0), methods, utils, stats, stats4, BiocGenerics (>=
+0.53.2)",
+"S7","1.0.0","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 4.2.0)","methods, utils"
+"Seqinfo","1.0.0","TRUE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","methods, BiocGenerics","stats, S4Vectors (>= 0.47.6), IRanges"
+"SparseArray","1.10.10","TRUE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 4.3.0), methods, Matrix, BiocGenerics (>= 0.43.1),
+MatrixGenerics (>= 1.11.1), S4Vectors (>= 0.43.2), S4Arrays (>=
+1.10.1)","utils, stats, matrixStats, IRanges, XVector"
+"SummarizedExperiment","1.40.0","TRUE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 4.0.0), methods, MatrixGenerics (>= 1.1.3),
+GenomicRanges (>= 1.61.4), Biobase","utils, stats, tools, Matrix, BiocGenerics (>= 0.51.3),
+S4Vectors (>= 0.33.7), IRanges (>= 2.23.9), Seqinfo, S4Arrays
+(>= 1.1.1), DelayedArray (>= 0.31.12)"
+"TxDb.Hsapiens.UCSC.hg19.knownGene","3.22.1","TRUE","analysis_dependency",,"","C:/Rlib/RSA_GDM_4.5","GenomicFeatures","AnnotationDbi"
+"WGCNA","1.74","FALSE","analysis_dependency",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.0), dynamicTreeCut (>= 1.62), fastcluster","stats, grDevices, utils, matrixStats (>= 0.8.1), Hmisc,
+impute, splines, foreach, doParallel, preprocessCore, survival,
+parallel, Rcpp (>= 0.11.0)"
+"XML","3.99-0.25","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 4.0.0), methods, utils",
+"XVector","0.50.0","TRUE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 4.0.0), methods, BiocGenerics (>= 0.37.0), S4Vectors (>=
+0.27.12), IRanges (>= 2.43.8)","methods, utils, stats, tools, BiocGenerics, S4Vectors, IRanges"
+"abind","1.4-8","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 1.5.0)","methods, utils"
+"askpass","1.2.1","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5",,"sys (>= 2.1)"
+"backports","1.5.1","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.0.0)",
+"base","4.5.3","FALSE","other_installed_package","base","","C:/R/R-4.5.3/library",,
+"base64enc","0.1-6","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 2.9.0)",
+"bit","4.6.0","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.4.0)",
+"bit64","4.8.6","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.5.0)","bit (>= 4.0.0), graphics, methods, stats, utils"
+"bitops","1.1-0","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5",,
+"blob","1.3.0","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5",,"methods, rlang, vctrs (>= 0.2.1)"
+"boot","1.3-32","FALSE","other_installed_package","recommended","","C:/R/R-4.5.3/library","R (>= 3.0.0), graphics, stats",
+"bslib","0.12.0","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 2.10)","base64enc, cachem, fastmap (>= 1.1.1), grDevices, htmltools
+(>= 0.5.8), jquerylib (>= 0.1.3), jsonlite, lifecycle, memoise
+(>= 2.0.1), mime, rlang, sass (>= 0.4.9)"
+"cachem","1.1.0","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5",,"rlang, fastmap (>= 1.2.0)"
+"checkmate","2.3.4","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.0.0)","backports (>= 1.1.0), utils"
+"cigarillo","1.0.0","TRUE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","methods, BiocGenerics, S4Vectors (>= 0.47.2), IRanges,
+Biostrings","stats"
+"class","7.3-23","FALSE","other_installed_package","recommended","","C:/R/R-4.5.3/library","R (>= 3.0.0), stats, utils","MASS"
+"cli","3.6.6","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.4)","utils"
+"cluster","2.1.8.2","FALSE","other_installed_package","recommended","","C:/R/R-4.5.3/library","R (>= 3.5.0)","graphics, grDevices, stats, utils"
+"codetools","0.2-20","FALSE","other_installed_package","recommended","","C:/R/R-4.5.3/library","R (>= 2.1)",
+"coloc","5.2.3","FALSE","analysis_dependency",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.5)","data.table, ggplot2, methods, viridis, stats, grDevices,
+susieR (>= 0.12.06), utils"
+"colorspace","2.1-4","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.0.0), methods","graphics, grDevices, stats"
+"compiler","4.5.3","FALSE","other_installed_package","base","","C:/R/R-4.5.3/library",,
+"cowplot","1.2.0","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.5.0)","ggplot2 (>= 3.5.2), grid, gtable, grDevices, methods, rlang,
+scales"
+"cpp11","0.5.5","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 4.0.0)",
+"crayon","1.5.3","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5",,"grDevices, methods, utils"
+"curl","8.2.0","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.0.0)",
+"data.table","1.18.6.1","FALSE","analysis_dependency",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.4.0)","methods"
+"datasets","4.5.3","FALSE","other_installed_package","base","","C:/R/R-4.5.3/library",,
+"digest","0.6.39","FALSE","analysis_dependency",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.3.0)","utils"
+"digest","0.6.39","FALSE","analysis_dependency",,"","C:/R/R-4.5.3/library","R (>= 3.3.0)","utils"
+"doParallel","1.0.17","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 2.14.0), foreach (>= 1.2.0), iterators (>= 1.0.0),
+parallel, utils",
+"dynamicTreeCut","1.63-1","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 2.3.0), stats",
+"edgeR","4.8.2","TRUE","analysis_dependency",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.6.0), limma (>= 3.63.6)","methods, graphics, stats, utils, locfit"
+"evaluate","1.0.5","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.6.0)",
+"farver","2.1.2","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5",,
+"fastcluster","1.3.0","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.0.0)",
+"fastmap","1.2.0","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5",,
+"fastmatch","1.1-8","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 2.3.0)",
+"fgsea","1.36.2","TRUE","analysis_dependency",,"","C:/Rlib/RSA_GDM_4.5","R (>= 4.1)","Rcpp, data.table, BiocParallel, stats, ggplot2 (>= 2.2.0),
+cowplot, grid, fastmatch, Matrix, scales, utils"
+"fontawesome","0.5.3","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.3.0)","rlang (>= 1.0.6), htmltools (>= 0.5.1.1)"
+"foreach","1.5.2","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 2.5.0)","codetools, utils, iterators"
+"foreign","0.8-91","FALSE","other_installed_package","recommended","","C:/R/R-4.5.3/library","R (>= 4.0.0)","methods, utils, stats"
+"formatR","1.14","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.2.3)",
+"fs","2.1.0","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 4.1)","methods"
+"futile.logger","1.4.9","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.0.0)","utils, lambda.r (>= 1.1.0), futile.options"
+"futile.options","1.0.1","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 2.8.0)",
+"generics","0.1.4","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.6)","methods"
+"ggplot2","4.0.3","FALSE","analysis_dependency",,"","C:/Rlib/RSA_GDM_4.5","R (>= 4.1)","cli, grDevices, grid, gtable (>= 0.3.6), isoband, lifecycle (>
+1.0.1), rlang (>= 1.1.0), S7, scales (>= 1.4.0), stats, vctrs
+(>= 0.6.0), withr (>= 2.5.0)"
+"ggrepel","0.9.8","FALSE","analysis_dependency",,"","C:/Rlib/RSA_GDM_4.5","R (>= 4.1.0), ggplot2 (>= 3.5.2)","grid, Rcpp, rlang (>= 1.1.6), S7, scales (>= 1.4.0), withr (>=
+3.0.2)"
+"glue","1.8.1","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 4.1)","methods"
+"grDevices","4.5.3","FALSE","other_installed_package","base","","C:/R/R-4.5.3/library",,
+"graphics","4.5.3","FALSE","other_installed_package","base","","C:/R/R-4.5.3/library",,"grDevices"
+"grid","4.5.3","FALSE","other_installed_package","base","","C:/R/R-4.5.3/library",,"grDevices, utils"
+"gridExtra","2.3.1","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5",,"gtable, grid, grDevices, graphics, utils"
+"gtable","0.3.6","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 4.0)","cli, glue, grid, lifecycle, rlang (>= 1.1.0), stats"
+"highr","0.12","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.3.0)","xfun (>= 0.18)"
+"hta20transcriptcluster.db","8.8.0","TRUE","analysis_dependency",,"","C:/Rlib/RSA_GDM_4.5","R (>= 2.7.0), methods, AnnotationDbi (>= 1.53.2), org.Hs.eg.db
+(>= 3.13.0)","methods, AnnotationDbi"
+"htmlTable","2.5.0","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 4.1)","stringr, knitr (>= 1.6), magrittr (>= 1.5), methods,
+checkmate, htmlwidgets, htmltools, rstudioapi (>= 0.6)"
+"htmltools","0.5.9","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 2.14.1)","base64enc, digest, fastmap (>= 1.1.0), grDevices, rlang (>=
+1.0.0), utils"
+"htmlwidgets","1.6.4","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5",,"grDevices, htmltools (>= 0.5.7), jsonlite (>= 0.9.16), knitr
+(>= 1.8), rmarkdown, yaml"
+"httr","1.4.9","FALSE","analysis_dependency",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.6)","curl (>= 5.1.0), jsonlite, mime, openssl (>= 0.8), R6"
+"impute","1.84.0","TRUE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 2.10)",
+"irlba","2.4.1","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.6.2), Matrix","stats, methods"
+"isoband","0.3.0","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5",,"cli, grid, rlang, utils"
+"iterators","1.0.14","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 2.5.0), utils",
+"jquerylib","0.1.4","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5",,"htmltools"
+"jsonlite","2.0.0","FALSE","analysis_dependency",,"","C:/Rlib/RSA_GDM_4.5","methods",
+"knitr","1.52","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.6.0)","evaluate (>= 0.15), highr (>= 0.11), methods, tools, xfun (>=
+0.52), yaml (>= 2.1.19)"
+"labeling","0.4.3","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5",,"stats, graphics"
+"lambda.r","1.2.6","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.0.0)","formatR"
+"lattice","0.22-9","FALSE","other_installed_package","recommended","","C:/R/R-4.5.3/library","R (>= 4.0.0)","grid, grDevices, graphics, stats, utils"
+"lifecycle","1.0.5","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.6)","cli (>= 3.4.0), rlang (>= 1.1.0)"
+"limma","3.66.0","TRUE","analysis_dependency",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.6.0)","grDevices, graphics, stats, utils, methods, statmod"
+"locfit","1.5-9.12","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 4.1.0)","lattice"
+"magrittr","2.0.5","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.4.0)",
+"matrixStats","1.5.0","FALSE","analysis_dependency",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.4.0)",
+"memoise","2.0.1","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5",,"rlang (>= 0.4.10), cachem"
+"methods","4.5.3","FALSE","other_installed_package","base","","C:/R/R-4.5.3/library",,"utils, stats"
+"mgcv","1.9-4","FALSE","other_installed_package","recommended","","C:/R/R-4.5.3/library","R (>= 4.4.0), nlme (>= 3.1-64)","methods, stats, graphics, Matrix, splines, utils"
+"mime","0.13","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5",,"tools"
+"mixsqp","0.3-54","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.3.0)","utils, stats, irlba, Rcpp (>= 0.12.15)"
+"nlme","3.1-168","FALSE","other_installed_package","recommended","","C:/R/R-4.5.3/library","R (>= 3.6.0)","graphics, stats, utils, lattice"
+"nnet","7.3-20","FALSE","other_installed_package","recommended","","C:/R/R-4.5.3/library","R (>= 3.0.0), stats, utils",
+"openssl","2.6.0","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5",,"askpass"
+"org.Hs.eg.db","3.22.0","TRUE","analysis_dependency",,"","C:/Rlib/RSA_GDM_4.5","R (>= 2.7.0), methods, AnnotationDbi (>= 1.71.1)",
+"parallel","4.5.3","FALSE","other_installed_package","base","","C:/R/R-4.5.3/library",,"tools, compiler"
+"patchwork","1.3.2","FALSE","analysis_dependency",,"","C:/Rlib/RSA_GDM_4.5",,"ggplot2 (>= 3.0.0), gtable (>= 0.3.6), grid, stats, grDevices,
+utils, graphics, rlang (>= 1.0.0), cli, farver"
+"pkgconfig","2.0.3","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5",,"utils"
+"plyr","1.8.9","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.1.0)","Rcpp (>= 0.11.0)"
+"png","0.1-9","FALSE","analysis_dependency",,"","C:/Rlib/RSA_GDM_4.5","R (>= 2.9.0)",
+"preprocessCore","1.72.0","TRUE","analysis_dependency",,"","C:/Rlib/RSA_GDM_4.5",,"stats"
+"rappdirs","0.3.4","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 4.1)",
+"reshape","0.8.10","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 2.6.1)","plyr"
+"restfulr","0.0.17","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.4.0), methods","XML, RCurl, rjson, S4Vectors (>= 0.13.15), yaml"
+"rjson","0.2.23","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 4.0.0)",
+"rlang","1.3.0","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 4.0.0)","utils"
+"rmarkdown","2.32","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.0)","bslib (>= 0.2.5.1), evaluate (>= 0.13), fontawesome (>=
+0.5.0), htmltools (>= 0.5.1), jquerylib, jsonlite, knitr (>=
+1.50), methods, tinytex (>= 0.31), tools, utils, xfun (>=
+0.36), yaml (>= 2.1.19)"
+"rpart","4.1.24","FALSE","other_installed_package","recommended","","C:/R/R-4.5.3/library","R (>= 2.15.0), graphics, stats, grDevices",
+"rstudioapi","0.19.0","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5",,
+"rtracklayer","1.70.1","TRUE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.5), methods, GenomicRanges (>= 1.37.2)","XML (>= 1.98-0), BiocGenerics (>= 0.35.3), S4Vectors (>=
+0.23.18), IRanges (>= 2.13.13), XVector (>= 0.19.7), Seqinfo,
+Biostrings (>= 2.77.2), curl, httr, Rsamtools (>= 1.31.2),
+GenomicAlignments (>= 1.15.6), BiocIO, tools, restfulr (>=
+0.0.13)"
+"sass","0.5.0","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5",,"fs (>= 1.2.4), htmltools (>= 0.5.1), R6, rappdirs, rlang (>=
+0.4.10)"
+"scales","1.4.0","FALSE","analysis_dependency",,"","C:/Rlib/RSA_GDM_4.5","R (>= 4.1)","cli, farver (>= 2.0.3), glue, labeling, lifecycle, R6,
+RColorBrewer, rlang (>= 1.1.0), viridisLite"
+"snow","0.4-4","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 2.13.1), utils",
+"spatial","7.3-18","FALSE","other_installed_package","recommended","","C:/R/R-4.5.3/library","R (>= 3.0.0), graphics, stats, utils",
+"splines","4.5.3","FALSE","other_installed_package","base","","C:/R/R-4.5.3/library",,"graphics, stats"
+"statmod","1.5.2","FALSE","other_installed_package",,"","C:/R/R-4.5.3/library","R (>= 3.0.0)","stats, graphics"
+"stats","4.5.3","FALSE","other_installed_package","base","","C:/R/R-4.5.3/library",,"utils, grDevices, graphics"
+"stats4","4.5.3","FALSE","other_installed_package","base","","C:/R/R-4.5.3/library",,"graphics, methods, stats"
+"stringi","1.8.9","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.4)","tools, utils, stats"
+"stringr","1.6.0","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 4.1.0)","cli, glue (>= 1.6.1), lifecycle (>= 1.0.3), magrittr, rlang
+(>= 1.0.0), stringi (>= 1.5.3), vctrs (>= 0.4.0)"
+"survival","3.8-6","FALSE","other_installed_package","recommended","","C:/R/R-4.5.3/library","R (>= 3.5.0)","graphics, Matrix, methods, splines, stats, utils"
+"susieR","0.14.2","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.0.0)","methods, graphics, grDevices, stats, Matrix, matrixStats,
+mixsqp, reshape, crayon, ggplot2"
+"sys","3.4.3","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5",,
+"tcltk","4.5.3","FALSE","other_installed_package","base","","C:/R/R-4.5.3/library",,"utils"
+"tinytex","0.61","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5",,"xfun (>= 0.48)"
+"tools","4.5.3","FALSE","other_installed_package","base","","C:/R/R-4.5.3/library",,
+"translations","4.5.3","FALSE","other_installed_package",,"","C:/R/R-4.5.3/library",,
+"utils","4.5.3","FALSE","other_installed_package","base","","C:/R/R-4.5.3/library",,
+"vctrs","0.7.3","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 4.0.0)","cli (>= 3.4.0), glue, lifecycle (>= 1.0.3), rlang (>= 1.1.7)"
+"viridis","0.6.5","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 2.10), viridisLite (>= 0.4.0)","ggplot2 (>= 1.0.1), gridExtra"
+"viridisLite","0.4.3","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 2.10)",
+"withr","3.0.3","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.6.0)","graphics, grDevices"
+"xfun","0.62","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5","R (>= 3.2.0)","grDevices, stats, tools"
+"yaml","2.3.12","FALSE","other_installed_package",,"","C:/Rlib/RSA_GDM_4.5",,

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this software release when reusing the analysis code."
+title: "RSA-GDM cross-tissue multi-omics analysis code"
+type: software
+authors:
+  - family-names: "Wang"
+    given-names: "Jing"
+    alias: "王婧"
+    email: "wangjing@zgwhfe.com"
+version: "1.0.0"
+date-released: "2026-11-28"
+license: MIT
+abstract: >-
+  Reproducibility package for an evidence-graded cross-tissue multi-omics
+  analysis of recurrent pregnancy loss and gestational diabetes mellitus.
